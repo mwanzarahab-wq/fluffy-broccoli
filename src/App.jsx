@@ -292,7 +292,7 @@ export default function App() {
         </section>
 
         <section className="stats wrap">
-          {[["3", "Internships"], ["5", "Projects built"], ["1", "Innovation award"]].map(([n, l]) => <div key={l} className="card"><h3>{n}</h3><p>{l}</p></div>)}
+          {[["3", "Internships"], ["7", "Projects built"], ["1", "Innovation award"]].map(([n, l]) => <div key={l} className="card"><h3>{n}</h3><p>{l}</p></div>)}
         </section>
 
         <section className="wrap grid2">
