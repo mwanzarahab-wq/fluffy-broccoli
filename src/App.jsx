@@ -12,7 +12,7 @@ const ME = {
 const SKILLS = [["Frontend", 9], ["Backend", 6], ["DevOps", 5], ["Mobile", 3], ["UI/UX", 8]];
 
 const PROJECTS = [
-  { slug: "resolve-ai", title: "ResolveAI", kind: "AI", badge: "ZRA–Zamtel Innovation Challenge 2026 Winner", link: null, linkNote: "Demo not public",
+  { slug: "resolve-ai", title: "ResolveAI", kind: "AI", badge: "ZRA–Zamtel Innovation Challenge 2026 Finalist Prize Winner", link: null, linkNote: "Demo not public",
     desc: "A WhatsApp assistant that answers questions from an organisation’s own records in plain words.",
     tags: ["AI", "WhatsApp"],
     detail: {
